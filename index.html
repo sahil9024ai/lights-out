@@ -170,7 +170,7 @@ footer p{margin:0;max-width:46em}
 
 <header class="top"><div class="wrap">
   <a class="logo" href="#top"><span class="lights"><i></i><i></i><i></i><i></i><i></i></span>Lights Out</a>
-  <nav><a href="#how">How to play</a><a href="#features">Features</a><a href="#circuits">Circuits</a><a href="#roadmap">Roadmap</a><a href="#updates">Updates</a></nav>
+  <nav><a href="#how">How to play</a><a href="#features">Features</a><a href="#circuits">Circuits</a><a href="#download">Download</a><a href="#roadmap">Roadmap</a><a href="#updates">Updates</a></nav>
   <a class="btn go" href="play/index.html">Play now</a>
 </div></header>
 
@@ -182,9 +182,9 @@ footer p{margin:0;max-width:46em}
     <p class="sub">A pixel racing game in the style of Formula 1 that runs right in your browser. Pick a team and a driver from the 2027 grid, race 24 real circuits, and fight for a world title season after season.</p>
     <div class="acts">
       <a class="btn go" href="play/index.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg>Play now</a>
-      <a class="btn" href="#how">How to play</a>
+      <a class="btn" href="#download"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m0 0l-4-4m4 4l4-4M3 15v3h14v-3" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>Download for Windows</a>
     </div>
-    <p class="note">Free · no download, no sign-up · keyboard, gamepad or touch · works on phones</p>
+    <p class="note">Free · play in the browser with no sign-up, or install it on Windows · keyboard, gamepad or touch · works on phones</p>
   </div>
   <div class="frame">
     <video src="assets/trailer.mp4" poster="assets/poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Gameplay: Kimi Antonelli at Monaco, a broken wing, a pit stop, a red flag and the win"></video>
@@ -315,6 +315,37 @@ footer p{margin:0;max-width:46em}
   </div>
 </div></section>
 
+<section id="download"><div class="wrap">
+  <style>
+  .dl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px}
+  .dl>div{background:var(--ink2);border:1px solid var(--line);padding:24px 26px 26px}
+  .dl .big{display:flex;flex-direction:column;gap:14px;border-top:4px solid var(--red)}
+  .dl .big h3{font-size:34px}
+  .dl .meta{color:var(--mute);font-weight:600;font-size:15px;margin:0}
+  .dl ol{margin:0;padding-left:22px;color:#d4d5da}
+  .dl li{margin-bottom:9px}
+  .dl li b{color:var(--paper)}
+  .dl .warn{margin:14px 0 0;padding:12px 14px;background:var(--ink3);border-left:3px solid var(--gold);font-size:15px;color:#d4d5da}
+  .dl .alt{margin:0;color:var(--mute);font-size:15px}
+  @media (max-width:900px){.dl{grid-template-columns:1fr}}
+  </style>
+  <div class="head"><div><p class="lab">Download</p><h2>Play it on your PC</h2></div><p>The same game as an app for Windows: its own window, full screen with F11, and no browser needed. Your seasons and best laps are saved on your computer.</p></div>
+  <div class="dl">
+    <div class="big"><h3>Lights Out for Windows</h3>
+      <p class="meta">Version 1.0.0 · Windows 10 and 11, 64-bit · 71 MB download · about 230 MB installed</p>
+      <p><a class="btn go" href="download/LightsOut-Setup-1.0.0.exe"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m0 0l-4-4m4 4l4-4M3 15v3h14v-3" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>Download installer (.exe)</a></p>
+      <p class="alt">On a Mac, Linux or a phone? <a href="play/index.html">Play in the browser</a>, it is the same game.</p></div>
+    <div><h3 style="margin-bottom:14px">How to install</h3><ol>
+      <li><b>Download</b> LightsOut-Setup-1.0.0.exe and open it.</li>
+      <li>If Windows shows <b>"Windows protected your PC"</b>, click <b>More info</b>, then <b>Run anyway</b>.</li>
+      <li>Click <b>Next</b>, choose where to install (or keep the default) and click <b>Install</b>. No admin rights needed.</li>
+      <li>Tick <b>Play Lights Out now</b> and click Finish. Next time, use the Lights Out icon on your desktop or in the Start menu.</li>
+    </ol>
+    <p class="warn">Why the warning? The game is new and not yet signed with a paid code-signing certificate, so Windows does not recognise it. It is the same game as on this website, packed as an app.</p>
+    <p class="alt" style="margin-top:14px">To remove it: Settings, Apps, Lights Out, Uninstall.</p></div>
+  </div>
+</div></section>
+
 <section id="roadmap"><div class="wrap">
   <div class="head"><div><p class="lab">What is coming</p><h2>Roadmap</h2></div><p>Lights Out keeps getting updates. This is the plan for the next ones. Plans can change, and ideas from players are welcome.</p></div>
   <div class="road">
@@ -335,6 +366,7 @@ footer p{margin:0;max-width:46em}
       <li><b>Online races</b><span>Race other players live.</span></li>
       <li><b>Share your livery</b><span>Send your team's design to a friend with a code.</span></li>
       <li><b>Phone app</b><span>Install it on your home screen like an app.</span></li>
+      <li><b>Mac app</b><span>The desktop app for macOS too.</span></li>
     </ul></div>
   </div>
   <p class="rnote">Want something on this list? <a href="https://github.com/sahil9024ai/lights-out/issues">Open an issue on GitHub</a> and say what you would like to see.</p>
@@ -354,6 +386,7 @@ footer p{margin:0;max-width:46em}
       <li>Your own team: add it to the grid or replace a team</li>
       <li>Race options menu with driving assists</li>
       <li>Landmarks at Monaco, Las Vegas, Singapore, Abu Dhabi and more</li>
+      <li>Windows app with an installer</li>
     </ul></div>
     <div><h3>Found a bug? Have an idea?</h3><p>Tell me. Open an issue on GitHub with what happened, which circuit you were on and what device you were playing on. Screenshots help a lot.</p>
       <p style="margin-top:18px"><a class="btn" href="https://github.com/sahil9024ai/lights-out/issues/new">Report a bug or idea</a></p>

@@ -3,6 +3,7 @@
 A pixel racing game in the style of Formula 1 that runs in the browser. Pick a team and a driver from the 2027 grid, race the 24 circuits of the 2027 calendar, and fight for the title season after season.
 
 **Play:** https://sahil9024ai.github.io/lights-out/play/
+**Windows download:** [LightsOut-Setup-1.0.0.exe](https://sahil9024ai.github.io/lights-out/download/LightsOut-Setup-1.0.0.exe) (71 MB, Windows 10 and 11, 64-bit)
 **Website:** https://sahil9024ai.github.io/lights-out/
 
 ![Pit stop at Monaco](assets/shot-pitstop.jpg)
@@ -35,6 +36,10 @@ A pixel racing game in the style of Formula 1 that runs in the browser. Pick a t
 | Race options | Esc or P | Start |
 
 On phones, hold the left and right edges of the screen to steer, use the pads at the bottom for brake and gas, and the BOX and menu buttons at the top right.
+
+## Windows app
+
+Download the installer, open it and follow the steps. If Windows shows "Windows protected your PC", click More info, then Run anyway: the game is not code-signed yet. It installs for your user only (no admin rights), adds Start menu and desktop shortcuts, and can be removed from Settings > Apps.
 
 ## Running it yourself
 
