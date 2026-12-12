@@ -1,0 +1,64 @@
+{
+  "name": "lights-out",
+  "version": "1.0.0",
+  "description": "Lights Out: a pixel racing game",
+  "main": "main.js",
+  "keywords": [],
+  "author": "Sahil Gupta",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "resedit": "^2.0.3"
+  },
+  "productName": "Lights Out",
+  "build": {
+    "appId": "io.github.sahil9024ai.lightsout",
+    "productName": "Lights Out",
+    "copyright": "Sahil Gupta",
+    "files": [
+      "main.js",
+      "app/**"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "asar": true,
+    "compression": "maximum",
+    "afterPack": "./afterPack.js",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Lights Out",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "uninstallDisplayName": "Lights Out",
+      "artifactName": "LightsOut-Setup-${version}.exe"
+    },
+    "portable": {
+      "artifactName": "LightsOut-Portable-${version}.exe"
+    }
+  }
+}
